@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #00f5d4;
+    text-shadow: 0 0 10px rgba(0, 245, 212, 0.5);
+}
+
+.status {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background-color: #16213e;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+#pemain {
+    font-weight: bold;
+    color: #f9ed69;
+    font-size: 1.5rem;
+}
+
+.papan {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 8px;
+    background-color: #0f3460;
+    padding: 8px;
+    border-radius: 12px;
+    margin: 0 auto 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.kotak {
+    background-color: #16213e;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.kotak:hover {
+    background-color: #0f3460;
+}
+
+/* Warna beda untuk X dan O */
+.kotak.x {
+    color: #00f5d4;
+}
+.kotak.o {
+    color: #f9ed69;
+}
+
+/* Efek garis pemenang */
+.kotak.menang {
+    background-color: #2ecc71;
+    animation: berkedip 0.8s infinite alternate;
+}
+
+@keyframes berkedip {
+    from { opacity: 0.8; }
+    to { opacity: 1; }
+}
+
+#tombolUlang {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#tombolUlang:hover {
+    background-color: #d13550;
+}
